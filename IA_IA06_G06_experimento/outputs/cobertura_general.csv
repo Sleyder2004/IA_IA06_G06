@@ -1,0 +1,4 @@
+metodo,preguntas_generadas,cobertura_%,IC95_inf_%,IC95_sup_%,cobertura_dentro_del_modelo_%,cobertura_gerente_%,cobertura_bodega_%,cobertura_finanzas_%
+LLM con perfiles,60,40.0,28.2,53.8,81.2,42.9,37.5,38.5
+LLM sin perfiles,60,32.3,22.4,42.9,65.6,39.3,33.3,15.4
+Regla simple,63,35.4,23.9,49.2,71.9,39.3,29.2,38.5

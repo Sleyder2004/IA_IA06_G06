@@ -1,0 +1,20 @@
+columna,descripcion,rol_semantico,tipo_dato,tipo_semantico,agregacion_valida,agregacion_no_valida,jerarquia,unidad,roles_interesados
+id_venta,Identificador único de cada línea de venta.,Identificador,Texto,Código,Conteo (distintos),"Suma, promedio",,,—
+fecha,Fecha en que se realizó la venta.,Dimensión temporal,Fecha,Fecha,"Agrupar por día, mes, año",Suma,día → mes → trimestre → año,,"Gerente, finanzas"
+provincia,Provincia del Ecuador donde está la sucursal.,Dimensión,Texto,Geografía,"Agrupar, filtrar",Suma,cantón → provincia,,Gerente
+canton,Cantón donde está la sucursal.,Dimensión,Texto,Geografía,"Agrupar, filtrar",Suma,cantón → provincia,,Gerente
+sucursal,Local o tienda donde se vendió.,Dimensión,Texto,Organización,"Agrupar, filtrar",Suma,sucursal → cantón,,Gerente
+bodega,Bodega o almacén que despachó el producto.,Dimensión,Texto,Organización,"Agrupar, filtrar",Suma,,,Bodega
+categoria,"Categoría del producto (p. ej., lácteos, limpieza).",Dimensión,Texto,Producto,"Agrupar, filtrar",Suma,producto → categoría,,"Gerente, bodega"
+producto,Nombre o código del producto vendido.,Dimensión,Texto,Producto,"Agrupar, filtrar, ranking",Suma,producto → categoría,,"Bodega, gerente"
+cantidad,Unidades vendidas en la línea.,Medida,Entero,Cantidad,"Suma, promedio",—,,unidades,"Bodega, gerente"
+precio_unitario,"Precio de venta de una unidad, sin IVA.",Medida,Decimal,Moneda (precio),"Promedio, mín., máx.",Suma,,USD,"Finanzas, gerente"
+costo_unitario,Costo de una unidad para el negocio.,Medida,Decimal,Moneda (precio),"Promedio, mín., máx.",Suma,,USD,Finanzas
+descuento,Descuento aplicado a la línea.,Medida,Decimal,Moneda,"Suma, promedio",—,,USD,Finanzas
+importe,Total de la línea sin IVA: cantidad × precio − descuento.,Medida,Decimal,Moneda,"Suma, promedio",—,,USD,"Gerente, finanzas"
+iva,IVA cobrado en la línea.,Medida,Decimal,Moneda (impuesto),Suma,—,,USD,Finanzas
+forma_pago,Medio de pago usado por el cliente.,Dimensión,Texto,Categoría,"Agrupar, filtrar",Suma,,,Finanzas
+tipo_cliente,Consumidor final o empresa.,Dimensión,Texto,Categoría,"Agrupar, filtrar",Suma,,,"Gerente, finanzas"
+vendedor,Persona que registró la venta.,Dimensión,Texto,Persona,"Agrupar, ranking",Suma,vendedor → sucursal,,Gerente
+stock_disponible,Unidades que quedan en la bodega después de la venta.,Medida (saldo),Entero,Cantidad (saldo),"Último valor, mínimo",Suma entre fechas,,unidades,Bodega
+devolucion,Indica si la línea fue devuelta.,Dimensión,Sí/No,Indicador,"Conteo, % del total",Suma,,,"Bodega, finanzas"

@@ -1,0 +1,184 @@
+id_predicha,metodo,rol_objetivo,pregunta,medida,agregacion,dimension,filtro,periodo,modelo_llm,fecha_generacion
+Q0001,LLM con perfiles,gerente,¿Cuánto vendimos hoy?,importe,suma,ninguna,ninguno,día,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0002,LLM con perfiles,gerente,¿Cómo vamos en ventas este mes comparado con el mes pasado?,importe,suma,ninguna,ninguno,comparación entre periodos,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0003,LLM con perfiles,gerente,¿Cuánto vendimos este mes frente al mismo mes del año pasado?,importe,suma,ninguna,ninguno,comparación entre periodos,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0004,LLM con perfiles,gerente,¿Cuál es la sucursal que más vende?,importe,suma,sucursal,ninguno,mes,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0005,LLM con perfiles,gerente,¿Qué sucursal está vendiendo menos este trimestre?,importe,mínimo,sucursal,ninguno,trimestre,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0006,LLM con perfiles,gerente,¿Quién es el vendedor que más vendió esta semana?,importe,suma,vendedor,ninguno,semana,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0007,LLM con perfiles,gerente,¿Cuántas ventas hizo cada vendedor este mes?,num_ventas,conteo,vendedor,ninguno,mes,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0008,LLM con perfiles,gerente,¿Cuál es la tendencia de las ventas mes a mes en el año?,importe,suma,fecha,ninguno,año,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0009,LLM con perfiles,gerente,¿Cuánto creció la venta de este año respecto al anterior?,importe,porcentaje,ninguna,ninguno,comparación entre periodos,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0010,LLM con perfiles,gerente,¿Qué porcentaje de las ventas representa cada categoría?,importe,porcentaje,categoria,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0011,LLM con perfiles,gerente,¿Cuáles son los 5 productos más vendidos del mes?,cantidad,suma,producto,ninguno,mes,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0012,LLM con perfiles,gerente,¿Cuál es el ticket promedio por sucursal?,ticket_promedio,promedio,sucursal,ninguno,mes,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0013,LLM con perfiles,gerente,¿Cuántas ventas tuvimos esta semana?,num_ventas,conteo,ninguna,ninguno,semana,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0014,LLM con perfiles,gerente,¿Cuánto vendimos en cada provincia este año?,importe,suma,provincia,ninguno,año,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0015,LLM con perfiles,gerente,¿Cuánto nos compran las empresas comparado con los consumidores finales?,importe,suma,tipo_cliente,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0016,LLM con perfiles,gerente,¿Cuál fue la ganancia total del mes?,ganancia,suma,ninguna,ninguno,mes,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0017,LLM con perfiles,gerente,¿Qué categoría está creciendo más este trimestre?,importe,suma,categoria,ninguno,comparación entre periodos,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0018,LLM con perfiles,gerente,¿Cuál fue el mejor día de ventas de la semana?,importe,máximo,fecha,ninguno,semana,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0019,LLM con perfiles,gerente,¿Cuánto vendió cada cantón de la provincia?,importe,suma,canton,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0020,LLM con perfiles,gerente,¿Qué vendedor tiene el ticket promedio más alto?,ticket_promedio,máximo,vendedor,ninguno,mes,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0021,LLM con perfiles,bodega,¿Qué productos se están acabando?,stock_disponible,mínimo,producto,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0022,LLM con perfiles,bodega,¿Cuánto stock queda de cada producto en la bodega principal?,stock_disponible,último valor,producto,bodega=Bodega principal,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0023,LLM con perfiles,bodega,¿Cuánto inventario tiene cada bodega?,stock_disponible,último valor,bodega,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0024,LLM con perfiles,bodega,¿Cuántas unidades salieron hoy?,cantidad,suma,ninguna,ninguno,día,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0025,LLM con perfiles,bodega,¿Cuántas unidades se despacharon por bodega esta semana?,cantidad,suma,bodega,ninguno,semana,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0026,LLM con perfiles,bodega,¿Qué productos no se han movido en los últimos tres meses?,cantidad,suma,producto,ninguno,trimestre,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0027,LLM con perfiles,bodega,¿Qué productos salen más rápido?,rotacion,máximo,producto,ninguno,mes,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0028,LLM con perfiles,bodega,¿Cuál es la rotación de inventario por categoría?,rotacion,promedio,categoria,ninguno,mes,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0029,LLM con perfiles,bodega,¿Cuántas unidades se venden en promedio por día de cada producto?,cantidad,promedio,producto,ninguno,día,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0030,LLM con perfiles,bodega,¿Qué tengo que pedir esta semana?,stock_disponible,mínimo,producto,ninguno,semana,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0031,LLM con perfiles,bodega,¿Cuántas devoluciones hubo este mes?,devoluciones,conteo,ninguna,ninguno,mes,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0032,LLM con perfiles,bodega,¿Qué productos tienen más devoluciones?,devoluciones,conteo,producto,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0033,LLM con perfiles,bodega,¿Qué porcentaje de lo vendido se devuelve por categoría?,devoluciones,porcentaje,categoria,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0034,LLM con perfiles,bodega,¿Desde qué bodega salen más devoluciones?,devoluciones,conteo,bodega,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0035,LLM con perfiles,bodega,¿Cuántas unidades se vendieron de cada categoría este mes?,cantidad,suma,categoria,ninguno,mes,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0036,LLM con perfiles,bodega,¿Cuál es el stock total por categoría?,stock_disponible,último valor,categoria,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0037,LLM con perfiles,bodega,¿Cuál es el producto con menos stock en este momento?,stock_disponible,mínimo,producto,ninguno,día,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0038,LLM con perfiles,bodega,¿Cuántas unidades salieron por día durante la última semana?,cantidad,suma,fecha,ninguno,semana,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0039,LLM con perfiles,bodega,¿Qué productos se vendieron más esta semana para reponer?,cantidad,suma,producto,ninguno,semana,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0040,LLM con perfiles,bodega,¿Cuántas unidades despachó cada sucursal este mes?,cantidad,suma,sucursal,ninguno,mes,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0041,LLM con perfiles,finanzas,¿Cuál es el margen de ganancia de este mes?,margen,promedio,ninguna,ninguno,mes,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0042,LLM con perfiles,finanzas,¿Cuál es el margen por categoría?,margen,promedio,categoria,ninguno,mes,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0043,LLM con perfiles,finanzas,¿Qué productos tienen el margen más bajo?,margen,mínimo,producto,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0044,LLM con perfiles,finanzas,¿Cuál fue la utilidad bruta del mes?,ganancia,suma,ninguna,ninguno,mes,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0045,LLM con perfiles,finanzas,¿Cuál es el costo de ventas de este mes?,costo_total,suma,ninguna,ninguno,mes,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0046,LLM con perfiles,finanzas,¿Cuánto IVA cobramos este mes?,iva,suma,ninguna,ninguno,mes,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0047,LLM con perfiles,finanzas,¿Cuánto IVA se generó cada mes del año?,iva,suma,fecha,ninguno,año,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0048,LLM con perfiles,finanzas,¿Cuánto dimos en descuentos este mes?,descuento,suma,ninguna,ninguno,mes,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0049,LLM con perfiles,finanzas,¿Qué porcentaje de las ventas se va en descuentos?,descuento,porcentaje,ninguna,ninguno,mes,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0050,LLM con perfiles,finanzas,¿Qué vendedor da más descuentos?,descuento,suma,vendedor,ninguno,mes,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0051,LLM con perfiles,finanzas,¿Cuánto se cobró en efectivo y cuánto con tarjeta o transferencia?,importe,suma,forma_pago,ninguno,mes,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0052,LLM con perfiles,finanzas,¿Qué porcentaje de las ventas se paga con tarjeta?,importe,porcentaje,forma_pago,ninguno,mes,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0053,LLM con perfiles,finanzas,¿Cuánto facturamos a empresas este mes?,importe,suma,ninguna,tipo_cliente=Empresa,mes,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0054,LLM con perfiles,finanzas,¿Cuál es el costo promedio por categoría?,costo_unitario,promedio,categoria,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0055,LLM con perfiles,finanzas,¿Cuánto dinero representan las devoluciones del mes?,devoluciones,suma,ninguna,ninguno,mes,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0056,LLM con perfiles,finanzas,¿Cuáles fueron las ventas netas de cada mes?,importe,suma,fecha,ninguno,año,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0057,LLM con perfiles,finanzas,¿Cuál es la ganancia por sucursal?,ganancia,suma,sucursal,ninguno,mes,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0058,LLM con perfiles,finanzas,¿Cómo se compara el margen de este trimestre con el anterior?,margen,promedio,ninguna,ninguno,comparación entre periodos,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0059,LLM con perfiles,finanzas,¿Cuál es el precio promedio de venta por producto?,precio_unitario,promedio,producto,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0060,LLM con perfiles,finanzas,¿Cuánto se facturó en total en el año?,importe,suma,ninguna,ninguno,año,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0061,LLM sin perfiles,sin rol,¿Cuánto vendimos en total este mes?,importe,suma,ninguna,ninguno,mes,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0062,LLM sin perfiles,sin rol,¿Cuáles fueron las ventas por mes durante este año?,importe,suma,fecha,ninguno,año,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0063,LLM sin perfiles,sin rol,¿Qué sucursal vendió más en el último trimestre?,importe,suma,sucursal,ninguno,trimestre,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0064,LLM sin perfiles,sin rol,¿Cuáles son los 10 productos más vendidos?,cantidad,suma,producto,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0065,LLM sin perfiles,sin rol,¿Qué categoría genera más ingresos?,importe,suma,categoria,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0066,LLM sin perfiles,sin rol,¿Cuántas ventas se hicieron ayer?,num_ventas,conteo,ninguna,ninguno,día,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0067,LLM sin perfiles,sin rol,¿Cuál es el ticket promedio por venta?,ticket_promedio,promedio,ninguna,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0068,LLM sin perfiles,sin rol,¿Qué vendedor tiene las ventas más altas este mes?,importe,suma,vendedor,ninguno,mes,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0069,LLM sin perfiles,sin rol,¿Cómo se comparan las ventas de este mes con las del mes pasado?,importe,suma,ninguna,ninguno,comparación entre periodos,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0070,LLM sin perfiles,sin rol,¿Cuánto se vendió en cada provincia?,importe,suma,provincia,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0071,LLM sin perfiles,sin rol,¿Cuáles son las ventas por cantón en Azuay?,importe,suma,canton,provincia=Azuay,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0072,LLM sin perfiles,sin rol,¿Qué forma de pago es la más usada por los clientes?,num_ventas,conteo,forma_pago,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0073,LLM sin perfiles,sin rol,¿Cuánto se vendió a empresas y cuánto a consumidores finales?,importe,suma,tipo_cliente,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0074,LLM sin perfiles,sin rol,¿Cuál es el producto con menos ventas?,cantidad,mínimo,producto,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0075,LLM sin perfiles,sin rol,¿Cuántas unidades se vendieron esta semana?,cantidad,suma,ninguna,ninguno,semana,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0076,LLM sin perfiles,sin rol,¿Cuál es el margen de ganancia promedio?,margen,promedio,ninguna,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0077,LLM sin perfiles,sin rol,¿Qué productos dejan más ganancia?,ganancia,suma,producto,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0078,LLM sin perfiles,sin rol,¿Cuál es la ganancia total del año?,ganancia,suma,ninguna,ninguno,año,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0079,LLM sin perfiles,sin rol,¿Cuánto se dio en descuentos este mes?,descuento,suma,ninguna,ninguno,mes,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0080,LLM sin perfiles,sin rol,¿Qué sucursal aplica más descuentos?,descuento,suma,sucursal,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0081,LLM sin perfiles,sin rol,¿Cuánto IVA se cobró en el último mes?,iva,suma,ninguna,ninguno,mes,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0082,LLM sin perfiles,sin rol,¿Cuál es el precio promedio de los productos de cada categoría?,precio_unitario,promedio,categoria,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0083,LLM sin perfiles,sin rol,¿Cuál es el producto más caro?,precio_unitario,máximo,producto,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0084,LLM sin perfiles,sin rol,¿Cuántas devoluciones hubo este mes?,devoluciones,conteo,ninguna,ninguno,mes,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0085,LLM sin perfiles,sin rol,¿Qué productos tienen más devoluciones?,devoluciones,conteo,producto,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0086,LLM sin perfiles,sin rol,¿Qué porcentaje de las ventas se devolvió?,devoluciones,porcentaje,ninguna,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0087,LLM sin perfiles,sin rol,¿Cuánto stock queda de cada producto?,stock_disponible,último valor,producto,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0088,LLM sin perfiles,sin rol,¿Qué productos están por agotarse?,stock_disponible,mínimo,producto,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0089,LLM sin perfiles,sin rol,¿Cuánto inventario hay en cada bodega?,stock_disponible,último valor,bodega,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0090,LLM sin perfiles,sin rol,¿Cuál fue el mejor día de ventas del mes?,importe,máximo,fecha,ninguno,mes,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0091,LLM sin perfiles,sin rol,¿En qué mes vendimos menos el año pasado?,importe,mínimo,fecha,ninguno,año,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0092,LLM sin perfiles,sin rol,¿Cuál es la tendencia de ventas en los últimos seis meses?,importe,suma,fecha,ninguno,semestre,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0093,LLM sin perfiles,sin rol,¿Cuántas unidades vendió cada vendedor?,cantidad,suma,vendedor,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0094,LLM sin perfiles,sin rol,¿Cuál es la venta promedio por sucursal?,ticket_promedio,promedio,sucursal,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0095,LLM sin perfiles,sin rol,¿Cuántas ventas se hicieron con tarjeta?,num_ventas,conteo,ninguna,forma_pago=Tarjeta,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0096,LLM sin perfiles,sin rol,¿Cuánto vendió la sucursal Centro este año?,importe,suma,ninguna,sucursal=Sucursal Centro,año,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0097,LLM sin perfiles,sin rol,¿Qué categoría creció más respecto al año anterior?,importe,suma,categoria,ninguno,comparación entre periodos,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0098,LLM sin perfiles,sin rol,¿Cuál es el costo total de lo vendido este mes?,costo_total,suma,ninguna,ninguno,mes,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0099,LLM sin perfiles,sin rol,¿Qué categoría tiene el margen más bajo?,margen,mínimo,categoria,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0100,LLM sin perfiles,sin rol,¿Cuánto se vendió de lácteos este trimestre?,importe,suma,ninguna,categoria=Lácteos,trimestre,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0101,LLM sin perfiles,sin rol,¿Cuál es el porcentaje de ventas de cada categoría?,importe,porcentaje,categoria,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0102,LLM sin perfiles,sin rol,¿Qué provincia tiene el ticket promedio más alto?,ticket_promedio,máximo,provincia,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0103,LLM sin perfiles,sin rol,¿Cuántas ventas tuvo cada sucursal la semana pasada?,num_ventas,conteo,sucursal,ninguno,semana,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0104,LLM sin perfiles,sin rol,¿Cuál es el descuento promedio por venta?,descuento,promedio,ninguna,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0105,LLM sin perfiles,sin rol,¿Qué vendedor da más descuentos?,descuento,suma,vendedor,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0106,LLM sin perfiles,sin rol,¿Cuánto IVA se generó por sucursal?,iva,suma,sucursal,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0107,LLM sin perfiles,sin rol,¿Cuál es el costo promedio de los productos por categoría?,costo_unitario,promedio,categoria,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0108,LLM sin perfiles,sin rol,¿Qué productos no se han vendido este mes?,cantidad,suma,producto,ninguno,mes,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0109,LLM sin perfiles,sin rol,¿Cuáles son las ventas diarias de esta semana?,importe,suma,fecha,ninguno,semana,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0110,LLM sin perfiles,sin rol,¿Qué tipo de cliente compra más unidades?,cantidad,suma,tipo_cliente,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0111,LLM sin perfiles,sin rol,¿Cuál es la ganancia por sucursal?,ganancia,suma,sucursal,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0112,LLM sin perfiles,sin rol,¿Qué bodega despachó más unidades?,cantidad,suma,bodega,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0113,LLM sin perfiles,sin rol,¿Cuántos productos distintos vendimos este mes?,cantidad,conteo,producto,ninguno,mes,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0114,LLM sin perfiles,sin rol,¿Cuál es el margen por categoría este año?,margen,promedio,categoria,ninguno,año,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0115,LLM sin perfiles,sin rol,¿Cuánto se vendió entre el 1 y el 15 de noviembre?,importe,suma,ninguna,ninguno,rango de fechas,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0116,LLM sin perfiles,sin rol,¿Qué cantón tiene más ventas?,importe,suma,canton,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0117,LLM sin perfiles,sin rol,¿Cuál es la rotación de inventario por categoría?,rotacion,promedio,categoria,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0118,LLM sin perfiles,sin rol,¿Cuántas devoluciones hubo por sucursal?,devoluciones,conteo,sucursal,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0119,LLM sin perfiles,sin rol,¿Cuál es el precio mínimo al que se vendió cada producto?,precio_unitario,mínimo,producto,ninguno,sin periodo,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0120,LLM sin perfiles,sin rol,¿Cuánto vendimos en total el año pasado?,importe,suma,ninguna,ninguno,año,Claude Opus 5.5 (claude.ai),2026-12-08
+Q0121,Regla simple,gerente,¿Cuál es el/la suma de cantidad?,cantidad,suma,ninguna,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0122,Regla simple,gerente,¿Cuál es el/la suma de cantidad por fecha?,cantidad,suma,fecha,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0123,Regla simple,gerente,¿Cuál es el/la suma de cantidad por provincia?,cantidad,suma,provincia,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0124,Regla simple,gerente,¿Cuál es el/la suma de cantidad por canton?,cantidad,suma,canton,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0125,Regla simple,gerente,¿Cuál es el/la suma de cantidad por sucursal?,cantidad,suma,sucursal,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0126,Regla simple,gerente,¿Cuál es el/la suma de cantidad por categoria?,cantidad,suma,categoria,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0127,Regla simple,gerente,¿Cuál es el/la suma de cantidad por producto?,cantidad,suma,producto,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0128,Regla simple,gerente,¿Cuál es el/la suma de cantidad por tipo_cliente?,cantidad,suma,tipo_cliente,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0129,Regla simple,gerente,¿Cuál es el/la suma de cantidad por vendedor?,cantidad,suma,vendedor,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0130,Regla simple,gerente,¿Cuál es el/la promedio de precio_unitario?,precio_unitario,promedio,ninguna,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0131,Regla simple,gerente,¿Cuál es el/la promedio de precio_unitario por fecha?,precio_unitario,promedio,fecha,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0132,Regla simple,gerente,¿Cuál es el/la promedio de precio_unitario por provincia?,precio_unitario,promedio,provincia,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0133,Regla simple,gerente,¿Cuál es el/la promedio de precio_unitario por canton?,precio_unitario,promedio,canton,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0134,Regla simple,gerente,¿Cuál es el/la promedio de precio_unitario por sucursal?,precio_unitario,promedio,sucursal,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0135,Regla simple,gerente,¿Cuál es el/la promedio de precio_unitario por categoria?,precio_unitario,promedio,categoria,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0136,Regla simple,gerente,¿Cuál es el/la promedio de precio_unitario por producto?,precio_unitario,promedio,producto,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0137,Regla simple,gerente,¿Cuál es el/la promedio de precio_unitario por tipo_cliente?,precio_unitario,promedio,tipo_cliente,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0138,Regla simple,gerente,¿Cuál es el/la promedio de precio_unitario por vendedor?,precio_unitario,promedio,vendedor,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0139,Regla simple,gerente,¿Cuál es el/la suma de importe?,importe,suma,ninguna,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0140,Regla simple,gerente,¿Cuál es el/la suma de importe por fecha?,importe,suma,fecha,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0141,Regla simple,gerente,¿Cuál es el/la suma de importe por provincia?,importe,suma,provincia,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0142,Regla simple,gerente,¿Cuál es el/la suma de importe por canton?,importe,suma,canton,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0143,Regla simple,gerente,¿Cuál es el/la suma de importe por sucursal?,importe,suma,sucursal,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0144,Regla simple,gerente,¿Cuál es el/la suma de importe por categoria?,importe,suma,categoria,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0145,Regla simple,gerente,¿Cuál es el/la suma de importe por producto?,importe,suma,producto,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0146,Regla simple,gerente,¿Cuál es el/la suma de importe por tipo_cliente?,importe,suma,tipo_cliente,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0147,Regla simple,gerente,¿Cuál es el/la suma de importe por vendedor?,importe,suma,vendedor,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0148,Regla simple,bodega,¿Cuál es el/la suma de cantidad?,cantidad,suma,ninguna,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0149,Regla simple,bodega,¿Cuál es el/la suma de cantidad por bodega?,cantidad,suma,bodega,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0150,Regla simple,bodega,¿Cuál es el/la suma de cantidad por categoria?,cantidad,suma,categoria,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0151,Regla simple,bodega,¿Cuál es el/la suma de cantidad por producto?,cantidad,suma,producto,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0152,Regla simple,bodega,¿Cuál es el/la último valor de stock_disponible?,stock_disponible,último valor,ninguna,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0153,Regla simple,bodega,¿Cuál es el/la último valor de stock_disponible por bodega?,stock_disponible,último valor,bodega,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0154,Regla simple,bodega,¿Cuál es el/la último valor de stock_disponible por categoria?,stock_disponible,último valor,categoria,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0155,Regla simple,bodega,¿Cuál es el/la último valor de stock_disponible por producto?,stock_disponible,último valor,producto,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0156,Regla simple,bodega,¿Cuál es el/la conteo de devolucion?,devoluciones,conteo,ninguna,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0157,Regla simple,bodega,¿Cuál es el/la conteo de devolucion por bodega?,devoluciones,conteo,bodega,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0158,Regla simple,bodega,¿Cuál es el/la conteo de devolucion por categoria?,devoluciones,conteo,categoria,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0159,Regla simple,bodega,¿Cuál es el/la conteo de devolucion por producto?,devoluciones,conteo,producto,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0160,Regla simple,finanzas,¿Cuál es el/la promedio de precio_unitario?,precio_unitario,promedio,ninguna,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0161,Regla simple,finanzas,¿Cuál es el/la promedio de precio_unitario por fecha?,precio_unitario,promedio,fecha,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0162,Regla simple,finanzas,¿Cuál es el/la promedio de precio_unitario por forma_pago?,precio_unitario,promedio,forma_pago,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0163,Regla simple,finanzas,¿Cuál es el/la promedio de precio_unitario por tipo_cliente?,precio_unitario,promedio,tipo_cliente,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0164,Regla simple,finanzas,¿Cuál es el/la promedio de costo_unitario?,costo_unitario,promedio,ninguna,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0165,Regla simple,finanzas,¿Cuál es el/la promedio de costo_unitario por fecha?,costo_unitario,promedio,fecha,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0166,Regla simple,finanzas,¿Cuál es el/la promedio de costo_unitario por forma_pago?,costo_unitario,promedio,forma_pago,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0167,Regla simple,finanzas,¿Cuál es el/la promedio de costo_unitario por tipo_cliente?,costo_unitario,promedio,tipo_cliente,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0168,Regla simple,finanzas,¿Cuál es el/la suma de descuento?,descuento,suma,ninguna,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0169,Regla simple,finanzas,¿Cuál es el/la suma de descuento por fecha?,descuento,suma,fecha,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0170,Regla simple,finanzas,¿Cuál es el/la suma de descuento por forma_pago?,descuento,suma,forma_pago,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0171,Regla simple,finanzas,¿Cuál es el/la suma de descuento por tipo_cliente?,descuento,suma,tipo_cliente,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0172,Regla simple,finanzas,¿Cuál es el/la suma de importe?,importe,suma,ninguna,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0173,Regla simple,finanzas,¿Cuál es el/la suma de importe por fecha?,importe,suma,fecha,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0174,Regla simple,finanzas,¿Cuál es el/la suma de importe por forma_pago?,importe,suma,forma_pago,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0175,Regla simple,finanzas,¿Cuál es el/la suma de importe por tipo_cliente?,importe,suma,tipo_cliente,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0176,Regla simple,finanzas,¿Cuál es el/la suma de iva?,iva,suma,ninguna,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0177,Regla simple,finanzas,¿Cuál es el/la suma de iva por fecha?,iva,suma,fecha,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0178,Regla simple,finanzas,¿Cuál es el/la suma de iva por forma_pago?,iva,suma,forma_pago,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0179,Regla simple,finanzas,¿Cuál es el/la suma de iva por tipo_cliente?,iva,suma,tipo_cliente,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0180,Regla simple,finanzas,¿Cuál es el/la conteo de devolucion?,devoluciones,conteo,ninguna,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0181,Regla simple,finanzas,¿Cuál es el/la conteo de devolucion por fecha?,devoluciones,conteo,fecha,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0182,Regla simple,finanzas,¿Cuál es el/la conteo de devolucion por forma_pago?,devoluciones,conteo,forma_pago,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08
+Q0183,Regla simple,finanzas,¿Cuál es el/la conteo de devolucion por tipo_cliente?,devoluciones,conteo,tipo_cliente,ninguno,sin periodo,ninguno (plantilla sin IA),2026-12-08

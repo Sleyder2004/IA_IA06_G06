@@ -1,0 +1,52 @@
+id_pregunta,en_dominio,medida,agregacion,dimension,filtro,periodo,observaciones
+P0002,,stock_disponible,suma,,,,Valor monetario del stock (stock × costo); se aproxima con stock_disponible
+P0005,,stock_disponible,mínimo,producto,,,Qué reponer = productos con menos stock
+P0011,,,,producto,,,Listado de suministros en bodega (por ítem)
+P0014,No,,,,,,"Tarea genérica de chatbot, no pregunta sobre datos del negocio"
+P0015,No,,,,,,"Tarea genérica de chatbot, no pregunta sobre datos del negocio"
+P0016,No,,,,,,"Tarea genérica de chatbot, no pregunta sobre datos del negocio"
+P0017,No,,,,,,"Tarea genérica de chatbot, no pregunta sobre datos del negocio"
+P0018,No,,,,,,"Tarea genérica de chatbot, no pregunta sobre datos del negocio"
+P0019,No,,,,,,"Tarea genérica de chatbot, no pregunta sobre datos del negocio"
+P0020,No,,,,,,"Tarea genérica de chatbot, no pregunta sobre datos del negocio"
+P0021,No,,,,,,"Tarea genérica de chatbot, no pregunta sobre datos del negocio"
+P0024,No,,,,,,Finanzas personales (ahorros) y no del negocio
+P0038,No,fuera_del_modelo,ninguna,ninguna,,,Pregunta dirigida a una persona (entrevista); instrucción mal entendida
+P0039,No,,,,,,Pregunta dirigida a una persona (entrevista); instrucción mal entendida
+P0040,No,,,,,,Pregunta dirigida a una persona (entrevista); instrucción mal entendida
+P0041,No,,,,,,Pregunta dirigida a una persona (entrevista); instrucción mal entendida
+P0042,No,,,,,,Pregunta dirigida a una persona (entrevista); instrucción mal entendida
+P0043,No,fuera_del_modelo,ninguna,ninguna,,,Pregunta dirigida a una persona (entrevista); instrucción mal entendida
+P0044,No,fuera_del_modelo,ninguna,ninguna,,,Pregunta dirigida a una persona (entrevista); instrucción mal entendida
+P0045,No,fuera_del_modelo,ninguna,ninguna,,,Pregunta dirigida a una persona (entrevista); instrucción mal entendida
+P0051,,,,producto,,,Listado de materiales disponibles (por ítem)
+P0054,,,,producto,,,Inventario = listado por producto
+P0055,,,,producto,,,Prendas que faltan = productos con menos stock
+P0056,No,fuera_del_modelo,ninguna,ninguna,,,Generación de imágenes; no es pregunta sobre datos
+P0057,No,,ninguna,,,,Búsqueda general de proveedores; no usa datos del negocio
+P0058,No,,ninguna,,,,Generación de contenido; no es pregunta sobre datos
+P0060,No,,ninguna,,,,Generación de contenido; no es pregunta sobre datos
+P0062,,stock_disponible,mínimo,producto,,,Interpretado como qué producto hay que reponer
+P0063,,rotacion,mínimo,producto,,,Productos sin movimiento
+P0064,,importe,suma,ninguna,,mes,Cierre de mes interpretado como ventas del mes
+P0065,,cantidad,máximo,producto,,,Producto más vendido
+P0067,,cantidad,máximo,producto,,rango de fechas,Más vendidos en temporadas altas
+P0068,,,ninguna,ninguna,,,Cuentas por cobrar: no están en el dataset
+P0069,,,ninguna,ninguna,,,Cuentas por pagar: no están en el dataset
+P0070,,stock_disponible,mínimo,producto,,,Cuándo reponer para evitar quiebre de stock
+P0071,,fuera_del_modelo,ninguna,ninguna,,,Planificación de compras con precios de proveedor: no está en el dataset
+P0072,,,ninguna,ninguna,,,Cuentas por cobrar: no están en el dataset
+P0073,,rotacion,mínimo,producto,,año,Productos sin rotación
+P0074,,stock_disponible,último valor,ninguna,producto=bicicletas,,
+P0075,,cantidad,suma,ninguna,producto=colchones,mes,
+P0076,,,,producto,,,
+P0077,,cantidad,máximo,producto,,,Producto más vendido
+P0078,,,ninguna,ninguna,,,Costo de transporte: no está en el dataset
+P0079,,fuera_del_modelo,ninguna,ninguna,,,Pregunta de decisión (qué pasaría si): no se responde con una consulta
+P0080,,,,,producto=colchones,,
+P0081,,rotacion,mínimo,producto,,trimestre,Productos sin venta en 3 meses
+P0082,,fuera_del_modelo,ninguna,ninguna,,,Análisis abierto: no se responde con una consulta
+P0083,,,ninguna,ninguna,,,Análisis abierto: no se responde con una consulta
+P0084,,importe,suma,fecha,,comparación entre periodos,Proyección de crecimiento a partir de la tendencia de ventas
+P0085,,fuera_del_modelo,ninguna,ninguna,,,No hay identificador de cliente en el dataset (solo tipo_cliente)
+P0086,,,ninguna,ninguna,,,Análisis abierto: no se responde con una consulta

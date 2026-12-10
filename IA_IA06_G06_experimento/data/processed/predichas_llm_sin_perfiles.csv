@@ -1,0 +1,61 @@
+pregunta,medida,agregacion,dimension,filtro,periodo
+¿Cuánto vendimos en total este mes?,importe,suma,ninguna,ninguno,mes
+¿Cuáles fueron las ventas por mes durante este año?,importe,suma,fecha,ninguno,año
+¿Qué sucursal vendió más en el último trimestre?,importe,suma,sucursal,ninguno,trimestre
+¿Cuáles son los 10 productos más vendidos?,cantidad,suma,producto,ninguno,sin periodo
+¿Qué categoría genera más ingresos?,importe,suma,categoria,ninguno,sin periodo
+¿Cuántas ventas se hicieron ayer?,num_ventas,conteo,ninguna,ninguno,día
+¿Cuál es el ticket promedio por venta?,ticket_promedio,promedio,ninguna,ninguno,sin periodo
+¿Qué vendedor tiene las ventas más altas este mes?,importe,suma,vendedor,ninguno,mes
+¿Cómo se comparan las ventas de este mes con las del mes pasado?,importe,suma,ninguna,ninguno,comparación entre periodos
+¿Cuánto se vendió en cada provincia?,importe,suma,provincia,ninguno,sin periodo
+¿Cuáles son las ventas por cantón en Azuay?,importe,suma,canton,provincia=Azuay,sin periodo
+¿Qué forma de pago es la más usada por los clientes?,num_ventas,conteo,forma_pago,ninguno,sin periodo
+¿Cuánto se vendió a empresas y cuánto a consumidores finales?,importe,suma,tipo_cliente,ninguno,sin periodo
+¿Cuál es el producto con menos ventas?,cantidad,mínimo,producto,ninguno,sin periodo
+¿Cuántas unidades se vendieron esta semana?,cantidad,suma,ninguna,ninguno,semana
+¿Cuál es el margen de ganancia promedio?,margen,promedio,ninguna,ninguno,sin periodo
+¿Qué productos dejan más ganancia?,ganancia,suma,producto,ninguno,sin periodo
+¿Cuál es la ganancia total del año?,ganancia,suma,ninguna,ninguno,año
+¿Cuánto se dio en descuentos este mes?,descuento,suma,ninguna,ninguno,mes
+¿Qué sucursal aplica más descuentos?,descuento,suma,sucursal,ninguno,sin periodo
+¿Cuánto IVA se cobró en el último mes?,iva,suma,ninguna,ninguno,mes
+¿Cuál es el precio promedio de los productos de cada categoría?,precio_unitario,promedio,categoria,ninguno,sin periodo
+¿Cuál es el producto más caro?,precio_unitario,máximo,producto,ninguno,sin periodo
+¿Cuántas devoluciones hubo este mes?,devoluciones,conteo,ninguna,ninguno,mes
+¿Qué productos tienen más devoluciones?,devoluciones,conteo,producto,ninguno,sin periodo
+¿Qué porcentaje de las ventas se devolvió?,devoluciones,porcentaje,ninguna,ninguno,sin periodo
+¿Cuánto stock queda de cada producto?,stock_disponible,último valor,producto,ninguno,sin periodo
+¿Qué productos están por agotarse?,stock_disponible,mínimo,producto,ninguno,sin periodo
+¿Cuánto inventario hay en cada bodega?,stock_disponible,último valor,bodega,ninguno,sin periodo
+¿Cuál fue el mejor día de ventas del mes?,importe,máximo,fecha,ninguno,mes
+¿En qué mes vendimos menos el año pasado?,importe,mínimo,fecha,ninguno,año
+¿Cuál es la tendencia de ventas en los últimos seis meses?,importe,suma,fecha,ninguno,semestre
+¿Cuántas unidades vendió cada vendedor?,cantidad,suma,vendedor,ninguno,sin periodo
+¿Cuál es la venta promedio por sucursal?,ticket_promedio,promedio,sucursal,ninguno,sin periodo
+¿Cuántas ventas se hicieron con tarjeta?,num_ventas,conteo,ninguna,forma_pago=Tarjeta,sin periodo
+¿Cuánto vendió la sucursal Centro este año?,importe,suma,ninguna,sucursal=Sucursal Centro,año
+¿Qué categoría creció más respecto al año anterior?,importe,suma,categoria,ninguno,comparación entre periodos
+¿Cuál es el costo total de lo vendido este mes?,costo_total,suma,ninguna,ninguno,mes
+¿Qué categoría tiene el margen más bajo?,margen,mínimo,categoria,ninguno,sin periodo
+¿Cuánto se vendió de lácteos este trimestre?,importe,suma,ninguna,categoria=Lácteos,trimestre
+¿Cuál es el porcentaje de ventas de cada categoría?,importe,porcentaje,categoria,ninguno,sin periodo
+¿Qué provincia tiene el ticket promedio más alto?,ticket_promedio,máximo,provincia,ninguno,sin periodo
+¿Cuántas ventas tuvo cada sucursal la semana pasada?,num_ventas,conteo,sucursal,ninguno,semana
+¿Cuál es el descuento promedio por venta?,descuento,promedio,ninguna,ninguno,sin periodo
+¿Qué vendedor da más descuentos?,descuento,suma,vendedor,ninguno,sin periodo
+¿Cuánto IVA se generó por sucursal?,iva,suma,sucursal,ninguno,sin periodo
+¿Cuál es el costo promedio de los productos por categoría?,costo_unitario,promedio,categoria,ninguno,sin periodo
+¿Qué productos no se han vendido este mes?,cantidad,suma,producto,ninguno,mes
+¿Cuáles son las ventas diarias de esta semana?,importe,suma,fecha,ninguno,semana
+¿Qué tipo de cliente compra más unidades?,cantidad,suma,tipo_cliente,ninguno,sin periodo
+¿Cuál es la ganancia por sucursal?,ganancia,suma,sucursal,ninguno,sin periodo
+¿Qué bodega despachó más unidades?,cantidad,suma,bodega,ninguno,sin periodo
+¿Cuántos productos distintos vendimos este mes?,cantidad,conteo,producto,ninguno,mes
+¿Cuál es el margen por categoría este año?,margen,promedio,categoria,ninguno,año
+¿Cuánto se vendió entre el 1 y el 15 de noviembre?,importe,suma,ninguna,ninguno,rango de fechas
+¿Qué cantón tiene más ventas?,importe,suma,canton,ninguno,sin periodo
+¿Cuál es la rotación de inventario por categoría?,rotacion,promedio,categoria,ninguno,sin periodo
+¿Cuántas devoluciones hubo por sucursal?,devoluciones,conteo,sucursal,ninguno,sin periodo
+¿Cuál es el precio mínimo al que se vendió cada producto?,precio_unitario,mínimo,producto,ninguno,sin periodo
+¿Cuánto vendimos en total el año pasado?,importe,suma,ninguna,ninguno,año

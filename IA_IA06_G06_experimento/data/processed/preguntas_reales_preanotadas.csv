@@ -1,0 +1,87 @@
+id_pregunta,id_encuestado,rol,pregunta,fuente,medida,agregacion,dimension,filtro,periodo,revisar
+P0001,E001,finanzas,Cuánto de inventario se tiene?,Encuesta,stock_disponible,último valor,ninguna,ninguno,sin periodo,
+P0002,E001,finanzas,Que valor tiene ese inventario?,Encuesta,stock_disponible,último valor,ninguna,ninguno,sin periodo,
+P0003,E001,finanzas,Que productos más han rotado?,Encuesta,rotacion,máximo,producto,ninguno,sin periodo,
+P0004,E001,finanzas,Que productos menos han rotado?,Encuesta,rotacion,mínimo,producto,ninguno,sin periodo,
+P0005,E001,finanzas,Que producto se necesita comprar con urgencia?,Encuesta,fuera_del_modelo,suma,producto,ninguno,sin periodo,Sí
+P0006,E002,bodega,analiza los datos subidos al archivo X y dime frecuencias,Encuesta,fuera_del_modelo,suma,ninguna,ninguno,sin periodo,Sí
+P0007,E002,bodega,revisa documento x y encuentra el error,Encuesta,fuera_del_modelo,suma,ninguna,ninguno,sin periodo,Sí
+P0008,E002,bodega,revisa el documento de compras y analiza como disminuir gastos,Encuesta,fuera_del_modelo,ninguna,ninguna,ninguno,sin periodo,
+P0009,E002,bodega,revisa archivo x y dime que equipo esta dando mas falla,Encuesta,fuera_del_modelo,máximo,ninguna,ninguno,sin periodo,Sí
+P0010,E002,bodega,"en el documento x, el equipo 4 da mucha falla por que",Encuesta,fuera_del_modelo,suma,ninguna,ninguno,sin periodo,Sí
+P0011,E002,bodega,necesito inventario actualizado de suministros en bodega actualizadp,Encuesta,stock_disponible,último valor,bodega,ninguno,sin periodo,
+P0012,E002,bodega,cuales son los proximos equipos a mantenimiento,Encuesta,fuera_del_modelo,suma,ninguna,ninguno,sin periodo,Sí
+P0013,E002,bodega,cuanto se gastara esta semana en mantenimientos programados,Encuesta,fuera_del_modelo,ninguna,ninguna,ninguno,semana,
+P0014,E003,gerente,Chat gpt responde al siguiente correo,Encuesta,fuera_del_modelo,suma,ninguna,ninguno,sin periodo,Sí
+P0015,E003,gerente,Chat actúa como un experto el riesgos laborales y elabora una matriz de riesgos para el puesto de trabajo de estibador,Encuesta,fuera_del_modelo,mínimo,ninguna,ninguno,sin periodo,Sí
+P0016,E003,gerente,Actúa como un experto en neuro marketing y elabora un texto para encabezado de Instagram sobre seguridad y salud ocupacional,Encuesta,fuera_del_modelo,suma,ninguna,ninguno,sin periodo,Sí
+P0017,E003,gerente,Elabora un afiche de seguridad y salud ocupacional,Encuesta,fuera_del_modelo,suma,ninguna,ninguno,sin periodo,Sí
+P0018,E003,gerente,Dame ejemplo de pausas activas en el trabajo,Encuesta,fuera_del_modelo,mínimo,ninguna,ninguno,sin periodo,Sí
+P0019,E003,gerente,Actúa como experto en proyectos de turismo y elabora un proyecto de un complejo turístico,Encuesta,fuera_del_modelo,suma,ninguna,ninguno,sin periodo,Sí
+P0020,E003,gerente,Actúa como experto mecánico de motos y dime cómo arreglar una moto,Encuesta,fuera_del_modelo,suma,ninguna,ninguno,sin periodo,Sí
+P0021,E003,gerente,Como resetear un televisor Samsung,Encuesta,fuera_del_modelo,suma,ninguna,ninguno,sin periodo,Sí
+P0022,E004,gerente,¿Cómo están las ventas el día de hoy?,Encuesta,importe,suma,ninguna,ninguno,día,
+P0023,E004,gerente,¿Cómo están las ganancias de la semana?,Encuesta,ganancia,suma,ninguna,ninguno,semana,
+P0024,E004,gerente,Sobre la inversión de mis ahorros,Encuesta,fuera_del_modelo,ninguna,ninguna,ninguno,sin periodo,
+P0025,E004,gerente,Las perdidas ocasionadas,Encuesta,fuera_del_modelo,suma,ninguna,ninguno,sin periodo,Sí
+P0026,E004,gerente,El personal que trabaja conmigo,Encuesta,fuera_del_modelo,suma,ninguna,ninguno,sin periodo,Sí
+P0027,E004,gerente,Compras de materiales,Encuesta,fuera_del_modelo,ninguna,ninguna,ninguno,sin periodo,
+P0028,E004,gerente,Ingresos y egresos,Encuesta,fuera_del_modelo,ninguna,ninguna,ninguno,sin periodo,
+P0029,E004,gerente,Valores invertidos,Encuesta,fuera_del_modelo,ninguna,ninguna,ninguno,sin periodo,
+P0030,E005,finanzas,CUAL ES EL TOTAL DE VENTAS DE ESTE MES,Encuesta,importe,suma,ninguna,ninguno,mes,
+P0031,E005,finanzas,CUALES SON LOS PRODUCTOS VENCIDOS,Encuesta,fuera_del_modelo,ninguna,producto,ninguno,sin periodo,
+P0032,E005,finanzas,CUANTO INVENTARIO TENEMOS,Encuesta,stock_disponible,último valor,ninguna,ninguno,sin periodo,
+P0033,E005,finanzas,QUE PRODUCTOS SALEN MAS RAPIDO,Encuesta,rotacion,máximo,producto,ninguno,sin periodo,
+P0034,E005,finanzas,QUE CLIENTE PAGA PUNTUAL,Encuesta,fuera_del_modelo,suma,ninguna,ninguno,sin periodo,Sí
+P0035,E005,finanzas,QUE CLIENTE TIENE MAS CUENTAS VENCIDAS,Encuesta,fuera_del_modelo,ninguna,ninguna,ninguno,sin periodo,
+P0036,E005,finanzas,CUANTO INVENTARIO SE COMPRÓ,Encuesta,fuera_del_modelo,ninguna,ninguna,ninguno,sin periodo,
+P0037,E005,finanzas,QUE OBLIGACIONES TENEMOS VENCIDAS,Encuesta,fuera_del_modelo,ninguna,ninguna,ninguno,sin periodo,
+P0038,E006,gerente,Que estrategia de mercado implementaría para vender más,Encuesta,importe,máximo,ninguna,ninguno,sin periodo,
+P0039,E006,gerente,Conoce sobre marketing digital,Encuesta,fuera_del_modelo,suma,ninguna,ninguno,sin periodo,Sí
+P0040,E006,gerente,Que haría si le ponen un negocio igual a su lado,Encuesta,fuera_del_modelo,suma,ninguna,ninguno,sin periodo,Sí
+P0041,E006,gerente,Ha hecho estudio de mercado,Encuesta,fuera_del_modelo,suma,ninguna,ninguno,sin periodo,Sí
+P0042,E006,gerente,Que haría para mantener los clientes,Encuesta,fuera_del_modelo,suma,ninguna,ninguno,sin periodo,Sí
+P0043,E006,gerente,Que tipo de promociones aplicaría con sus clientes,Encuesta,descuento,suma,ninguna,ninguno,sin periodo,
+P0044,E006,gerente,Maneja inventarios,Encuesta,stock_disponible,último valor,ninguna,ninguno,sin periodo,
+P0045,E006,gerente,Tiene programa de facturación,Encuesta,importe,suma,ninguna,ninguno,sin periodo,
+P0046,E007,gerente,Cuánto dinero ha gastado la empresa este mes?,Encuesta,fuera_del_modelo,ninguna,ninguna,ninguno,mes,
+P0047,E007,gerente,Qué productos están por agotarse?,Encuesta,stock_disponible,mínimo,producto,ninguno,sin periodo,
+P0048,E007,gerente,Cuáles son las facturas pendientes de pago?,Encuesta,fuera_del_modelo,ninguna,ninguna,ninguno,sin periodo,
+P0049,E007,gerente,Cuánto hemos gastado en mantenimiento de equipos este mes?,Encuesta,fuera_del_modelo,ninguna,ninguna,ninguno,mes,
+P0050,E007,gerente,Qué compras están pendientes de aprobación?,Encuesta,fuera_del_modelo,ninguna,ninguna,ninguno,sin periodo,
+P0051,E007,gerente,Qué materiales tenemos disponibles en bodega?,Encuesta,stock_disponible,último valor,bodega,ninguno,sin periodo,
+P0052,E007,gerente,Cuánto dinero ha ingresado a la empresa durante este mes?,Encuesta,importe,suma,ninguna,ninguno,mes,
+P0053,E007,gerente,Cuáles son los gastos más elevados de la empresa? Son ejemplos sencillos,Encuesta,fuera_del_modelo,ninguna,ninguna,ninguno,sin periodo,
+P0054,E008,gerente,Quiero un inventario rápido,Encuesta,stock_disponible,último valor,ninguna,ninguno,sin periodo,
+P0055,E008,gerente,Que me diga las prendas q faltan,Encuesta,stock_disponible,mínimo,ninguna,ninguno,sin periodo,
+P0056,E008,gerente,Necesito imágenes de prendas en tendencia,Encuesta,fuera_del_modelo,suma,fecha,ninguno,sin periodo,Sí
+P0057,E008,gerente,Me de un listado de Proveedores confiables,Encuesta,fuera_del_modelo,ninguna,ninguna,ninguno,sin periodo,
+P0058,E008,gerente,Imágenes listas para publicar,Encuesta,fuera_del_modelo,suma,ninguna,ninguno,sin periodo,Sí
+P0059,E008,gerente,Cuentas de ingresos y egresos,Encuesta,fuera_del_modelo,ninguna,ninguna,ninguno,sin periodo,
+P0060,E008,gerente,Publicidad y manejo de redes sociales,Encuesta,fuera_del_modelo,suma,ninguna,ninguno,sin periodo,Sí
+P0061,E009,gerente,Cómo está el inventario,Encuesta,stock_disponible,último valor,ninguna,ninguno,sin periodo,
+P0062,E009,gerente,Necesita algún producto específico,Encuesta,fuera_del_modelo,suma,producto,ninguno,sin periodo,Sí
+P0063,E009,gerente,Qué es lo que no se te vende desde hace mucho,Encuesta,importe,suma,ninguna,ninguno,sin periodo,
+P0064,E009,gerente,Cómo va el cierre de mes,Encuesta,fuera_del_modelo,suma,ninguna,ninguno,mes,Sí
+P0065,E009,gerente,Qué producto es el que más se vende,Encuesta,importe,máximo,producto,ninguno,sin periodo,
+P0066,E010,bodega,Cuáles son los productos que me dejan más rentabilidad ?,Encuesta,ganancia,máximo,producto,ninguno,sin periodo,
+P0067,E010,bodega,Cuáles son los productos que más se han vendido en la Navidad y otras épocas altas ?,Encuesta,importe,máximo,producto,ninguno,sin periodo,
+P0068,E010,bodega,Cuáles son las cuentas por cobrar que tienen más de un mes de atraso?,Encuesta,fuera_del_modelo,ninguna,ninguna,ninguno,mes,
+P0069,E010,bodega,Cuál es el monto que debo pagar a proveedores hasta esta fin de semana ?,Encuesta,fuera_del_modelo,ninguna,ninguna,ninguno,semana,
+P0070,E010,bodega,"De acuerdo a información histórica sobre productos en específico, cuando debo hacer pedido para no tener un stock out?",Encuesta,stock_disponible,último valor,producto,ninguno,sin periodo,
+P0071,E010,bodega,"Hay productos que tienden a subir de precio considerablemente, cuál es la cantidad que debo pedir hoy para tener buenos precios ?",Encuesta,stock_disponible,mínimo,producto,ninguno,día,
+P0072,E010,bodega,Hasta fin de mes cuál es el dinero que debo cobrar por cuentas de clientes ?,Encuesta,fuera_del_modelo,suma,ninguna,ninguno,mes,Sí
+P0073,E010,bodega,Cuáles son los productos que no han tenido rotación en mas de 1 año calendario ?,Encuesta,rotacion,máximo,producto,ninguno,año,
+P0074,E011,bodega,Dime el inventario de bicicletas,Encuesta,stock_disponible,último valor,ninguna,ninguno,sin periodo,
+P0075,E011,bodega,Cuantos colchones hemos vendido este mes,Encuesta,importe,suma,ninguna,ninguno,mes,
+P0076,E011,bodega,Que prodcuto esta cerca de agotarse,Encuesta,stock_disponible,mínimo,ninguna,ninguno,sin periodo,
+P0077,E011,bodega,Cual producto es el top 1,Encuesta,fuera_del_modelo,máximo,producto,ninguno,sin periodo,Sí
+P0078,E011,bodega,Cuanto me esta costando el transporte de las bicicletas,Encuesta,fuera_del_modelo,suma,ninguna,ninguno,sin periodo,Sí
+P0079,E011,bodega,Puedo aprovechar la promocion de navidad aunque se me estanque ese prodcuto hasta el proximo año,Encuesta,descuento,suma,ninguna,ninguno,año,
+P0080,E011,bodega,¿Cuánto me dejó de ganancia real la venta de colchones este mes?,Encuesta,ganancia,suma,ninguna,ninguno,mes,
+P0081,E011,bodega,¿Qué productos llevan más de tres meses sin venderse?,Encuesta,importe,máximo,producto,ninguno,mes,
+P0082,E012,gerente,Qué oportunidades ves en los servicios que tenemos en base a los datos de nuestros clientes,Encuesta,cantidad,suma,ninguna,ninguno,sin periodo,
+P0083,E012,gerente,Qué riesgos tendríamos en base a los datos,Encuesta,fuera_del_modelo,suma,ninguna,ninguno,sin periodo,Sí
+P0084,E012,gerente,Cuales son las proyecciones de crecimiento,Encuesta,fuera_del_modelo,suma,ninguna,ninguno,comparación entre periodos,Sí
+P0085,E012,gerente,Qué clientes representan la mayoría de las ventas,Encuesta,importe,suma,ninguna,ninguno,sin periodo,
+P0086,E012,gerente,Qué ves en los datos que no hayamos notado,Encuesta,fuera_del_modelo,suma,ninguna,ninguno,sin periodo,Sí

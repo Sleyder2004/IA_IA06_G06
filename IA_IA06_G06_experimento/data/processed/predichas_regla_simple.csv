@@ -1,0 +1,64 @@
+rol_objetivo,pregunta,medida,agregacion,dimension,filtro,periodo
+gerente,¿Cuál es el/la suma de cantidad?,cantidad,suma,ninguna,ninguno,sin periodo
+gerente,¿Cuál es el/la suma de cantidad por fecha?,cantidad,suma,fecha,ninguno,sin periodo
+gerente,¿Cuál es el/la suma de cantidad por provincia?,cantidad,suma,provincia,ninguno,sin periodo
+gerente,¿Cuál es el/la suma de cantidad por canton?,cantidad,suma,canton,ninguno,sin periodo
+gerente,¿Cuál es el/la suma de cantidad por sucursal?,cantidad,suma,sucursal,ninguno,sin periodo
+gerente,¿Cuál es el/la suma de cantidad por categoria?,cantidad,suma,categoria,ninguno,sin periodo
+gerente,¿Cuál es el/la suma de cantidad por producto?,cantidad,suma,producto,ninguno,sin periodo
+gerente,¿Cuál es el/la suma de cantidad por tipo_cliente?,cantidad,suma,tipo_cliente,ninguno,sin periodo
+gerente,¿Cuál es el/la suma de cantidad por vendedor?,cantidad,suma,vendedor,ninguno,sin periodo
+gerente,¿Cuál es el/la promedio de precio_unitario?,precio_unitario,promedio,ninguna,ninguno,sin periodo
+gerente,¿Cuál es el/la promedio de precio_unitario por fecha?,precio_unitario,promedio,fecha,ninguno,sin periodo
+gerente,¿Cuál es el/la promedio de precio_unitario por provincia?,precio_unitario,promedio,provincia,ninguno,sin periodo
+gerente,¿Cuál es el/la promedio de precio_unitario por canton?,precio_unitario,promedio,canton,ninguno,sin periodo
+gerente,¿Cuál es el/la promedio de precio_unitario por sucursal?,precio_unitario,promedio,sucursal,ninguno,sin periodo
+gerente,¿Cuál es el/la promedio de precio_unitario por categoria?,precio_unitario,promedio,categoria,ninguno,sin periodo
+gerente,¿Cuál es el/la promedio de precio_unitario por producto?,precio_unitario,promedio,producto,ninguno,sin periodo
+gerente,¿Cuál es el/la promedio de precio_unitario por tipo_cliente?,precio_unitario,promedio,tipo_cliente,ninguno,sin periodo
+gerente,¿Cuál es el/la promedio de precio_unitario por vendedor?,precio_unitario,promedio,vendedor,ninguno,sin periodo
+gerente,¿Cuál es el/la suma de importe?,importe,suma,ninguna,ninguno,sin periodo
+gerente,¿Cuál es el/la suma de importe por fecha?,importe,suma,fecha,ninguno,sin periodo
+gerente,¿Cuál es el/la suma de importe por provincia?,importe,suma,provincia,ninguno,sin periodo
+gerente,¿Cuál es el/la suma de importe por canton?,importe,suma,canton,ninguno,sin periodo
+gerente,¿Cuál es el/la suma de importe por sucursal?,importe,suma,sucursal,ninguno,sin periodo
+gerente,¿Cuál es el/la suma de importe por categoria?,importe,suma,categoria,ninguno,sin periodo
+gerente,¿Cuál es el/la suma de importe por producto?,importe,suma,producto,ninguno,sin periodo
+gerente,¿Cuál es el/la suma de importe por tipo_cliente?,importe,suma,tipo_cliente,ninguno,sin periodo
+gerente,¿Cuál es el/la suma de importe por vendedor?,importe,suma,vendedor,ninguno,sin periodo
+bodega,¿Cuál es el/la suma de cantidad?,cantidad,suma,ninguna,ninguno,sin periodo
+bodega,¿Cuál es el/la suma de cantidad por bodega?,cantidad,suma,bodega,ninguno,sin periodo
+bodega,¿Cuál es el/la suma de cantidad por categoria?,cantidad,suma,categoria,ninguno,sin periodo
+bodega,¿Cuál es el/la suma de cantidad por producto?,cantidad,suma,producto,ninguno,sin periodo
+bodega,¿Cuál es el/la último valor de stock_disponible?,stock_disponible,último valor,ninguna,ninguno,sin periodo
+bodega,¿Cuál es el/la último valor de stock_disponible por bodega?,stock_disponible,último valor,bodega,ninguno,sin periodo
+bodega,¿Cuál es el/la último valor de stock_disponible por categoria?,stock_disponible,último valor,categoria,ninguno,sin periodo
+bodega,¿Cuál es el/la último valor de stock_disponible por producto?,stock_disponible,último valor,producto,ninguno,sin periodo
+bodega,¿Cuál es el/la conteo de devolucion?,devoluciones,conteo,ninguna,ninguno,sin periodo
+bodega,¿Cuál es el/la conteo de devolucion por bodega?,devoluciones,conteo,bodega,ninguno,sin periodo
+bodega,¿Cuál es el/la conteo de devolucion por categoria?,devoluciones,conteo,categoria,ninguno,sin periodo
+bodega,¿Cuál es el/la conteo de devolucion por producto?,devoluciones,conteo,producto,ninguno,sin periodo
+finanzas,¿Cuál es el/la promedio de precio_unitario?,precio_unitario,promedio,ninguna,ninguno,sin periodo
+finanzas,¿Cuál es el/la promedio de precio_unitario por fecha?,precio_unitario,promedio,fecha,ninguno,sin periodo
+finanzas,¿Cuál es el/la promedio de precio_unitario por forma_pago?,precio_unitario,promedio,forma_pago,ninguno,sin periodo
+finanzas,¿Cuál es el/la promedio de precio_unitario por tipo_cliente?,precio_unitario,promedio,tipo_cliente,ninguno,sin periodo
+finanzas,¿Cuál es el/la promedio de costo_unitario?,costo_unitario,promedio,ninguna,ninguno,sin periodo
+finanzas,¿Cuál es el/la promedio de costo_unitario por fecha?,costo_unitario,promedio,fecha,ninguno,sin periodo
+finanzas,¿Cuál es el/la promedio de costo_unitario por forma_pago?,costo_unitario,promedio,forma_pago,ninguno,sin periodo
+finanzas,¿Cuál es el/la promedio de costo_unitario por tipo_cliente?,costo_unitario,promedio,tipo_cliente,ninguno,sin periodo
+finanzas,¿Cuál es el/la suma de descuento?,descuento,suma,ninguna,ninguno,sin periodo
+finanzas,¿Cuál es el/la suma de descuento por fecha?,descuento,suma,fecha,ninguno,sin periodo
+finanzas,¿Cuál es el/la suma de descuento por forma_pago?,descuento,suma,forma_pago,ninguno,sin periodo
+finanzas,¿Cuál es el/la suma de descuento por tipo_cliente?,descuento,suma,tipo_cliente,ninguno,sin periodo
+finanzas,¿Cuál es el/la suma de importe?,importe,suma,ninguna,ninguno,sin periodo
+finanzas,¿Cuál es el/la suma de importe por fecha?,importe,suma,fecha,ninguno,sin periodo
+finanzas,¿Cuál es el/la suma de importe por forma_pago?,importe,suma,forma_pago,ninguno,sin periodo
+finanzas,¿Cuál es el/la suma de importe por tipo_cliente?,importe,suma,tipo_cliente,ninguno,sin periodo
+finanzas,¿Cuál es el/la suma de iva?,iva,suma,ninguna,ninguno,sin periodo
+finanzas,¿Cuál es el/la suma de iva por fecha?,iva,suma,fecha,ninguno,sin periodo
+finanzas,¿Cuál es el/la suma de iva por forma_pago?,iva,suma,forma_pago,ninguno,sin periodo
+finanzas,¿Cuál es el/la suma de iva por tipo_cliente?,iva,suma,tipo_cliente,ninguno,sin periodo
+finanzas,¿Cuál es el/la conteo de devolucion?,devoluciones,conteo,ninguna,ninguno,sin periodo
+finanzas,¿Cuál es el/la conteo de devolucion por fecha?,devoluciones,conteo,fecha,ninguno,sin periodo
+finanzas,¿Cuál es el/la conteo de devolucion por forma_pago?,devoluciones,conteo,forma_pago,ninguno,sin periodo
+finanzas,¿Cuál es el/la conteo de devolucion por tipo_cliente?,devoluciones,conteo,tipo_cliente,ninguno,sin periodo

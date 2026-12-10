@@ -1,0 +1,61 @@
+rol_objetivo,pregunta,medida,agregacion,dimension,filtro,periodo
+gerente,¿Cuánto vendimos hoy?,importe,suma,ninguna,ninguno,día
+gerente,¿Cómo vamos en ventas este mes comparado con el mes pasado?,importe,suma,ninguna,ninguno,comparación entre periodos
+gerente,¿Cuánto vendimos este mes frente al mismo mes del año pasado?,importe,suma,ninguna,ninguno,comparación entre periodos
+gerente,¿Cuál es la sucursal que más vende?,importe,suma,sucursal,ninguno,mes
+gerente,¿Qué sucursal está vendiendo menos este trimestre?,importe,mínimo,sucursal,ninguno,trimestre
+gerente,¿Quién es el vendedor que más vendió esta semana?,importe,suma,vendedor,ninguno,semana
+gerente,¿Cuántas ventas hizo cada vendedor este mes?,num_ventas,conteo,vendedor,ninguno,mes
+gerente,¿Cuál es la tendencia de las ventas mes a mes en el año?,importe,suma,fecha,ninguno,año
+gerente,¿Cuánto creció la venta de este año respecto al anterior?,importe,porcentaje,ninguna,ninguno,comparación entre periodos
+gerente,¿Qué porcentaje de las ventas representa cada categoría?,importe,porcentaje,categoria,ninguno,sin periodo
+gerente,¿Cuáles son los 5 productos más vendidos del mes?,cantidad,suma,producto,ninguno,mes
+gerente,¿Cuál es el ticket promedio por sucursal?,ticket_promedio,promedio,sucursal,ninguno,mes
+gerente,¿Cuántas ventas tuvimos esta semana?,num_ventas,conteo,ninguna,ninguno,semana
+gerente,¿Cuánto vendimos en cada provincia este año?,importe,suma,provincia,ninguno,año
+gerente,¿Cuánto nos compran las empresas comparado con los consumidores finales?,importe,suma,tipo_cliente,ninguno,sin periodo
+gerente,¿Cuál fue la ganancia total del mes?,ganancia,suma,ninguna,ninguno,mes
+gerente,¿Qué categoría está creciendo más este trimestre?,importe,suma,categoria,ninguno,comparación entre periodos
+gerente,¿Cuál fue el mejor día de ventas de la semana?,importe,máximo,fecha,ninguno,semana
+gerente,¿Cuánto vendió cada cantón de la provincia?,importe,suma,canton,ninguno,sin periodo
+gerente,¿Qué vendedor tiene el ticket promedio más alto?,ticket_promedio,máximo,vendedor,ninguno,mes
+bodega,¿Qué productos se están acabando?,stock_disponible,mínimo,producto,ninguno,sin periodo
+bodega,¿Cuánto stock queda de cada producto en la bodega principal?,stock_disponible,último valor,producto,bodega=Bodega principal,sin periodo
+bodega,¿Cuánto inventario tiene cada bodega?,stock_disponible,último valor,bodega,ninguno,sin periodo
+bodega,¿Cuántas unidades salieron hoy?,cantidad,suma,ninguna,ninguno,día
+bodega,¿Cuántas unidades se despacharon por bodega esta semana?,cantidad,suma,bodega,ninguno,semana
+bodega,¿Qué productos no se han movido en los últimos tres meses?,cantidad,suma,producto,ninguno,trimestre
+bodega,¿Qué productos salen más rápido?,rotacion,máximo,producto,ninguno,mes
+bodega,¿Cuál es la rotación de inventario por categoría?,rotacion,promedio,categoria,ninguno,mes
+bodega,¿Cuántas unidades se venden en promedio por día de cada producto?,cantidad,promedio,producto,ninguno,día
+bodega,¿Qué tengo que pedir esta semana?,stock_disponible,mínimo,producto,ninguno,semana
+bodega,¿Cuántas devoluciones hubo este mes?,devoluciones,conteo,ninguna,ninguno,mes
+bodega,¿Qué productos tienen más devoluciones?,devoluciones,conteo,producto,ninguno,sin periodo
+bodega,¿Qué porcentaje de lo vendido se devuelve por categoría?,devoluciones,porcentaje,categoria,ninguno,sin periodo
+bodega,¿Desde qué bodega salen más devoluciones?,devoluciones,conteo,bodega,ninguno,sin periodo
+bodega,¿Cuántas unidades se vendieron de cada categoría este mes?,cantidad,suma,categoria,ninguno,mes
+bodega,¿Cuál es el stock total por categoría?,stock_disponible,último valor,categoria,ninguno,sin periodo
+bodega,¿Cuál es el producto con menos stock en este momento?,stock_disponible,mínimo,producto,ninguno,día
+bodega,¿Cuántas unidades salieron por día durante la última semana?,cantidad,suma,fecha,ninguno,semana
+bodega,¿Qué productos se vendieron más esta semana para reponer?,cantidad,suma,producto,ninguno,semana
+bodega,¿Cuántas unidades despachó cada sucursal este mes?,cantidad,suma,sucursal,ninguno,mes
+finanzas,¿Cuál es el margen de ganancia de este mes?,margen,promedio,ninguna,ninguno,mes
+finanzas,¿Cuál es el margen por categoría?,margen,promedio,categoria,ninguno,mes
+finanzas,¿Qué productos tienen el margen más bajo?,margen,mínimo,producto,ninguno,sin periodo
+finanzas,¿Cuál fue la utilidad bruta del mes?,ganancia,suma,ninguna,ninguno,mes
+finanzas,¿Cuál es el costo de ventas de este mes?,costo_total,suma,ninguna,ninguno,mes
+finanzas,¿Cuánto IVA cobramos este mes?,iva,suma,ninguna,ninguno,mes
+finanzas,¿Cuánto IVA se generó cada mes del año?,iva,suma,fecha,ninguno,año
+finanzas,¿Cuánto dimos en descuentos este mes?,descuento,suma,ninguna,ninguno,mes
+finanzas,¿Qué porcentaje de las ventas se va en descuentos?,descuento,porcentaje,ninguna,ninguno,mes
+finanzas,¿Qué vendedor da más descuentos?,descuento,suma,vendedor,ninguno,mes
+finanzas,¿Cuánto se cobró en efectivo y cuánto con tarjeta o transferencia?,importe,suma,forma_pago,ninguno,mes
+finanzas,¿Qué porcentaje de las ventas se paga con tarjeta?,importe,porcentaje,forma_pago,ninguno,mes
+finanzas,¿Cuánto facturamos a empresas este mes?,importe,suma,ninguna,tipo_cliente=Empresa,mes
+finanzas,¿Cuál es el costo promedio por categoría?,costo_unitario,promedio,categoria,ninguno,sin periodo
+finanzas,¿Cuánto dinero representan las devoluciones del mes?,devoluciones,suma,ninguna,ninguno,mes
+finanzas,¿Cuáles fueron las ventas netas de cada mes?,importe,suma,fecha,ninguno,año
+finanzas,¿Cuál es la ganancia por sucursal?,ganancia,suma,sucursal,ninguno,mes
+finanzas,¿Cómo se compara el margen de este trimestre con el anterior?,margen,promedio,ninguna,ninguno,comparación entre periodos
+finanzas,¿Cuál es el precio promedio de venta por producto?,precio_unitario,promedio,producto,ninguno,sin periodo
+finanzas,¿Cuánto se facturó en total en el año?,importe,suma,ninguna,ninguno,año

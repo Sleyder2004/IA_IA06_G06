@@ -1,0 +1,87 @@
+id_pregunta,id_encuestado,rol,pregunta,fuente
+P0001,E001,finanzas,Cuánto de inventario se tiene?,Encuesta
+P0002,E001,finanzas,Que valor tiene ese inventario?,Encuesta
+P0003,E001,finanzas,Que productos más han rotado?,Encuesta
+P0004,E001,finanzas,Que productos menos han rotado?,Encuesta
+P0005,E001,finanzas,Que producto se necesita comprar con urgencia?,Encuesta
+P0006,E002,bodega,analiza los datos subidos al archivo X y dime frecuencias,Encuesta
+P0007,E002,bodega,revisa documento x y encuentra el error,Encuesta
+P0008,E002,bodega,revisa el documento de compras y analiza como disminuir gastos,Encuesta
+P0009,E002,bodega,revisa archivo x y dime que equipo esta dando mas falla,Encuesta
+P0010,E002,bodega,"en el documento x, el equipo 4 da mucha falla por que",Encuesta
+P0011,E002,bodega,necesito inventario actualizado de suministros en bodega actualizadp,Encuesta
+P0012,E002,bodega,cuales son los proximos equipos a mantenimiento,Encuesta
+P0013,E002,bodega,cuanto se gastara esta semana en mantenimientos programados,Encuesta
+P0014,E003,gerente,Chat gpt responde al siguiente correo,Encuesta
+P0015,E003,gerente,Chat actúa como un experto el riesgos laborales y elabora una matriz de riesgos para el puesto de trabajo de estibador,Encuesta
+P0016,E003,gerente,Actúa como un experto en neuro marketing y elabora un texto para encabezado de Instagram sobre seguridad y salud ocupacional,Encuesta
+P0017,E003,gerente,Elabora un afiche de seguridad y salud ocupacional,Encuesta
+P0018,E003,gerente,Dame ejemplo de pausas activas en el trabajo,Encuesta
+P0019,E003,gerente,Actúa como experto en proyectos de turismo y elabora un proyecto de un complejo turístico,Encuesta
+P0020,E003,gerente,Actúa como experto mecánico de motos y dime cómo arreglar una moto,Encuesta
+P0021,E003,gerente,Como resetear un televisor Samsung,Encuesta
+P0022,E004,gerente,¿Cómo están las ventas el día de hoy?,Encuesta
+P0023,E004,gerente,¿Cómo están las ganancias de la semana?,Encuesta
+P0024,E004,gerente,Sobre la inversión de mis ahorros,Encuesta
+P0025,E004,gerente,Las perdidas ocasionadas,Encuesta
+P0026,E004,gerente,El personal que trabaja conmigo,Encuesta
+P0027,E004,gerente,Compras de materiales,Encuesta
+P0028,E004,gerente,Ingresos y egresos,Encuesta
+P0029,E004,gerente,Valores invertidos,Encuesta
+P0030,E005,finanzas,CUAL ES EL TOTAL DE VENTAS DE ESTE MES,Encuesta
+P0031,E005,finanzas,CUALES SON LOS PRODUCTOS VENCIDOS,Encuesta
+P0032,E005,finanzas,CUANTO INVENTARIO TENEMOS,Encuesta
+P0033,E005,finanzas,QUE PRODUCTOS SALEN MAS RAPIDO,Encuesta
+P0034,E005,finanzas,QUE CLIENTE PAGA PUNTUAL,Encuesta
+P0035,E005,finanzas,QUE CLIENTE TIENE MAS CUENTAS VENCIDAS,Encuesta
+P0036,E005,finanzas,CUANTO INVENTARIO SE COMPRÓ,Encuesta
+P0037,E005,finanzas,QUE OBLIGACIONES TENEMOS VENCIDAS,Encuesta
+P0038,E006,gerente,Que estrategia de mercado implementaría para vender más,Encuesta
+P0039,E006,gerente,Conoce sobre marketing digital,Encuesta
+P0040,E006,gerente,Que haría si le ponen un negocio igual a su lado,Encuesta
+P0041,E006,gerente,Ha hecho estudio de mercado,Encuesta
+P0042,E006,gerente,Que haría para mantener los clientes,Encuesta
+P0043,E006,gerente,Que tipo de promociones aplicaría con sus clientes,Encuesta
+P0044,E006,gerente,Maneja inventarios,Encuesta
+P0045,E006,gerente,Tiene programa de facturación,Encuesta
+P0046,E007,gerente,Cuánto dinero ha gastado la empresa este mes?,Encuesta
+P0047,E007,gerente,Qué productos están por agotarse?,Encuesta
+P0048,E007,gerente,Cuáles son las facturas pendientes de pago?,Encuesta
+P0049,E007,gerente,Cuánto hemos gastado en mantenimiento de equipos este mes?,Encuesta
+P0050,E007,gerente,Qué compras están pendientes de aprobación?,Encuesta
+P0051,E007,gerente,Qué materiales tenemos disponibles en bodega?,Encuesta
+P0052,E007,gerente,Cuánto dinero ha ingresado a la empresa durante este mes?,Encuesta
+P0053,E007,gerente,Cuáles son los gastos más elevados de la empresa? Son ejemplos sencillos,Encuesta
+P0054,E008,gerente,Quiero un inventario rápido,Encuesta
+P0055,E008,gerente,Que me diga las prendas q faltan,Encuesta
+P0056,E008,gerente,Necesito imágenes de prendas en tendencia,Encuesta
+P0057,E008,gerente,Me de un listado de Proveedores confiables,Encuesta
+P0058,E008,gerente,Imágenes listas para publicar,Encuesta
+P0059,E008,gerente,Cuentas de ingresos y egresos,Encuesta
+P0060,E008,gerente,Publicidad y manejo de redes sociales,Encuesta
+P0061,E009,gerente,Cómo está el inventario,Encuesta
+P0062,E009,gerente,Necesita algún producto específico,Encuesta
+P0063,E009,gerente,Qué es lo que no se te vende desde hace mucho,Encuesta
+P0064,E009,gerente,Cómo va el cierre de mes,Encuesta
+P0065,E009,gerente,Qué producto es el que más se vende,Encuesta
+P0066,E010,bodega,Cuáles son los productos que me dejan más rentabilidad ?,Encuesta
+P0067,E010,bodega,Cuáles son los productos que más se han vendido en la Navidad y otras épocas altas ?,Encuesta
+P0068,E010,bodega,Cuáles son las cuentas por cobrar que tienen más de un mes de atraso?,Encuesta
+P0069,E010,bodega,Cuál es el monto que debo pagar a proveedores hasta esta fin de semana ?,Encuesta
+P0070,E010,bodega,"De acuerdo a información histórica sobre productos en específico, cuando debo hacer pedido para no tener un stock out?",Encuesta
+P0071,E010,bodega,"Hay productos que tienden a subir de precio considerablemente, cuál es la cantidad que debo pedir hoy para tener buenos precios ?",Encuesta
+P0072,E010,bodega,Hasta fin de mes cuál es el dinero que debo cobrar por cuentas de clientes ?,Encuesta
+P0073,E010,bodega,Cuáles son los productos que no han tenido rotación en mas de 1 año calendario ?,Encuesta
+P0074,E011,bodega,Dime el inventario de bicicletas,Encuesta
+P0075,E011,bodega,Cuantos colchones hemos vendido este mes,Encuesta
+P0076,E011,bodega,Que prodcuto esta cerca de agotarse,Encuesta
+P0077,E011,bodega,Cual producto es el top 1,Encuesta
+P0078,E011,bodega,Cuanto me esta costando el transporte de las bicicletas,Encuesta
+P0079,E011,bodega,Puedo aprovechar la promocion de navidad aunque se me estanque ese prodcuto hasta el proximo año,Encuesta
+P0080,E011,bodega,¿Cuánto me dejó de ganancia real la venta de colchones este mes?,Encuesta
+P0081,E011,bodega,¿Qué productos llevan más de tres meses sin venderse?,Encuesta
+P0082,E012,gerente,Qué oportunidades ves en los servicios que tenemos en base a los datos de nuestros clientes,Encuesta
+P0083,E012,gerente,Qué riesgos tendríamos en base a los datos,Encuesta
+P0084,E012,gerente,Cuales son las proyecciones de crecimiento,Encuesta
+P0085,E012,gerente,Qué clientes representan la mayoría de las ventas,Encuesta
+P0086,E012,gerente,Qué ves en los datos que no hayamos notado,Encuesta

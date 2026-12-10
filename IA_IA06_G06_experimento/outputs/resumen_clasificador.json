@@ -1,0 +1,71 @@
+{
+  "evaluacion": "dejar un encuestado fuera (LOGO)",
+  "n_preguntas": 65,
+  "n_encuestados": 10,
+  "balance": {
+    "gerente": 28,
+    "bodega": 24,
+    "finanzas": 13
+  },
+  "encuestados_por_rol": {
+    "bodega": 3,
+    "finanzas": 2,
+    "gerente": 5
+  },
+  "n_entrenamiento": 59,
+  "n_prueba": 65,
+  "encuestados_prueba": [
+    "E001",
+    "E002",
+    "E004",
+    "E005",
+    "E007",
+    "E008",
+    "E009",
+    "E010",
+    "E011",
+    "E012"
+  ],
+  "busqueda": {
+    "elegido": "logreg",
+    "logreg": {
+      "parametros": "fijos: C=1, palabras 1-2, caracteres 3-5"
+    }
+  },
+  "f1_macro_media_de": {
+    "Regresión logística (TF-IDF)": [
+      0.296,
+      NaN
+    ],
+    "SVM lineal (TF-IDF)": [
+      0.266,
+      NaN
+    ],
+    "Clase mayoritaria": [
+      0.029,
+      NaN
+    ],
+    "Regla de palabras clave": [
+      0.296,
+      NaN
+    ]
+  },
+  "f1_macro_IC95": {
+    "Regresión logística (TF-IDF)": [
+      0.15774197425893718,
+      0.38904221506462683
+    ],
+    "SVM lineal (TF-IDF)": [
+      0.15240293516075518,
+      0.32344629156010235
+    ],
+    "Clase mayoritaria": [
+      0.0,
+      0.09375
+    ],
+    "Regla de palabras clave": [
+      0.17317284817284814,
+      0.4110815214747799
+    ]
+  }
+}

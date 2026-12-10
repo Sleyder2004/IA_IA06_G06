@@ -1,0 +1,13 @@
+id_encuestado,rol,cargo_exacto,sector_empresa,tamano_empresa,anios_experiencia,consentimiento,fecha_respuesta
+E001,finanzas,Asistente contable,"Manufactura (lácteos, muebles, cerámica, textiles, etc.)",Micro (1–9),3.0,Sí,2026-12-08
+E002,bodega,jefatura de mantenimiento,Otro,Grande (200 o más),1.0,Sí,2026-12-08
+E003,gerente,Técnico de seguridad laboral,"Agroindustria y exportación (banano, cacao, camarón, etc.)",Grande (200 o más),30.0,Sí,2026-12-08
+E004,gerente,Abogado,Comercio mayorista o distribuidora,Grande (200 o más),4.0,Sí,2026-12-08
+E005,finanzas,CONTADOR,"Manufactura (lácteos, muebles, cerámica, textiles, etc.)",Micro (1–9),10.0,Sí,2026-12-08
+E006,gerente,Técnico de GAD Piñas,"Servicios (peluquería, salud, educación, transporte, etc.)",Grande (200 o más),15.0,Sí,2026-12-08
+E007,gerente,Administrador,"Agroindustria y exportación (banano, cacao, camarón, etc.)",Grande (200 o más),1.0,Sí,2026-12-08
+E008,gerente,Dueño,"Comercio minorista: ropa, calzado o tecnología",Micro (1–9),30.0,Sí,2026-12-08
+E009,gerente,Departamento de Talento Humano,Otro,Grande (200 o más),0.0,Sí,2026-12-08
+E010,bodega,Coordinador administrativo,"Comercio minorista: otros (papelería, mercería, bazar, etc.)",Micro (1–9),5.0,Sí,2026-12-08
+E011,bodega,Cargador,Comercio mayorista o distribuidora,Micro (1–9),3.0,Sí,2026-12-08
+E012,gerente,Director,Otro,Pequeña (10–49),2.0,Sí,2026-12-08

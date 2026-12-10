@@ -1,0 +1,34 @@
+id_pregunta,rol,pregunta,medida,dimension
+P0006,bodega,analiza los datos subidos al archivo X y dime frecuencias,fuera_del_modelo,ninguna
+P0007,bodega,revisa documento x y encuentra el error,fuera_del_modelo,ninguna
+P0008,bodega,revisa el documento de compras y analiza como disminuir gastos,fuera_del_modelo,ninguna
+P0009,bodega,revisa archivo x y dime que equipo esta dando mas falla,fuera_del_modelo,ninguna
+P0010,bodega,"en el documento x, el equipo 4 da mucha falla por que",fuera_del_modelo,ninguna
+P0012,bodega,cuales son los proximos equipos a mantenimiento,fuera_del_modelo,ninguna
+P0013,bodega,cuanto se gastara esta semana en mantenimientos programados,fuera_del_modelo,ninguna
+P0025,gerente,Las perdidas ocasionadas,fuera_del_modelo,ninguna
+P0026,gerente,El personal que trabaja conmigo,fuera_del_modelo,ninguna
+P0027,gerente,Compras de materiales,fuera_del_modelo,ninguna
+P0028,gerente,Ingresos y egresos,fuera_del_modelo,ninguna
+P0029,gerente,Valores invertidos,fuera_del_modelo,ninguna
+P0031,finanzas,CUALES SON LOS PRODUCTOS VENCIDOS,fuera_del_modelo,producto
+P0034,finanzas,QUE CLIENTE PAGA PUNTUAL,fuera_del_modelo,ninguna
+P0035,finanzas,QUE CLIENTE TIENE MAS CUENTAS VENCIDAS,fuera_del_modelo,ninguna
+P0036,finanzas,CUANTO INVENTARIO SE COMPRÓ,fuera_del_modelo,ninguna
+P0037,finanzas,QUE OBLIGACIONES TENEMOS VENCIDAS,fuera_del_modelo,ninguna
+P0046,gerente,Cuánto dinero ha gastado la empresa este mes?,fuera_del_modelo,ninguna
+P0048,gerente,Cuáles son las facturas pendientes de pago?,fuera_del_modelo,ninguna
+P0049,gerente,Cuánto hemos gastado en mantenimiento de equipos este mes?,fuera_del_modelo,ninguna
+P0050,gerente,Qué compras están pendientes de aprobación?,fuera_del_modelo,ninguna
+P0053,gerente,Cuáles son los gastos más elevados de la empresa? Son ejemplos sencillos,fuera_del_modelo,ninguna
+P0059,gerente,Cuentas de ingresos y egresos,fuera_del_modelo,ninguna
+P0068,bodega,Cuáles son las cuentas por cobrar que tienen más de un mes de atraso?,fuera_del_modelo,ninguna
+P0069,bodega,Cuál es el monto que debo pagar a proveedores hasta esta fin de semana ?,fuera_del_modelo,ninguna
+P0071,bodega,"Hay productos que tienden a subir de precio considerablemente, cuál es la cantidad que debo pedir hoy para tener buenos precios ?",fuera_del_modelo,ninguna
+P0072,bodega,Hasta fin de mes cuál es el dinero que debo cobrar por cuentas de clientes ?,fuera_del_modelo,ninguna
+P0078,bodega,Cuanto me esta costando el transporte de las bicicletas,fuera_del_modelo,ninguna
+P0079,bodega,Puedo aprovechar la promocion de navidad aunque se me estanque ese prodcuto hasta el proximo año,fuera_del_modelo,ninguna
+P0082,gerente,Qué oportunidades ves en los servicios que tenemos en base a los datos de nuestros clientes,fuera_del_modelo,ninguna
+P0083,gerente,Qué riesgos tendríamos en base a los datos,fuera_del_modelo,ninguna
+P0085,gerente,Qué clientes representan la mayoría de las ventas,fuera_del_modelo,ninguna
+P0086,gerente,Qué ves en los datos que no hayamos notado,fuera_del_modelo,ninguna
